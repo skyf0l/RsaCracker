@@ -1,4 +1,4 @@
-FROM rust:1.100 AS builder
+FROM rust:1.101 AS builder
 WORKDIR /usr/src/rsacracker
 COPY . .
 RUN --mount=type=cache,target=/usr/local/cargo/registry \

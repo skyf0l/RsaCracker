@@ -6,8 +6,8 @@ edition = "2021"
 [dependencies]
 lazy_static = "1"
 openssl = "0.10"
-ssh-key = { version = "0.6", features = ["encryption"] }
-rand = "0.8"
+ssh-key = { version = "0.7", features = ["encryption"] }
+rand = "0.10"
 
 [dependencies.rug]
 version = "1"
